@@ -1,6 +1,6 @@
-# GT-NoelInvite — Thư Mời Giáng Sinh Gon tech 24.12
+# GT-NoelInvite — Thư Mời Giáng Sinh Gon tech 25.12
 
-Trang thư mời Giáng Sinh tương tác của **Gon tech** (24.12.2026 · Từ 16:00 · Dress Code: Xanh Lá Cây & Đỏ), tự động triển khai lên GitHub Pages qua GitHub Actions CI/CD.
+Trang thư mời Giáng Sinh tương tác của **Gon tech** (25.12.2026 · Từ 17:00 · Dress Code: Xanh Lá Cây, Đỏ & Trắng), tự động triển khai lên GitHub Pages qua GitHub Actions CI/CD.
 
 ## Link xem trực tuyến
 - **Trang chính:** https://hrgontech.github.io/GT-NoelInvite/
