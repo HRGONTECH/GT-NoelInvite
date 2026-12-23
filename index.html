@@ -39,12 +39,13 @@
       font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       color: var(--ivory);
       background:
-        radial-gradient(ellipse 85% 42% at 50% -10%, rgba(255, 224, 148, 0.16), transparent 58%),
-        radial-gradient(ellipse 85% 52% at 50% -8%, rgba(52, 122, 212, 0.56), transparent 66%),
-        radial-gradient(ellipse 55% 45% at 88% 82%, rgba(15, 78, 56, 0.30), transparent 62%),
-        radial-gradient(ellipse 55% 45% at 12% 84%, rgba(15, 78, 56, 0.28), transparent 62%),
-        radial-gradient(ellipse 40% 35% at 50% 45%, rgba(228, 195, 123, 0.08), transparent 60%),
-        linear-gradient(170deg, #0b1c38 0%, #091830 48%, #050f20 100%);
+        radial-gradient(ellipse 65% 44% at 14% 10%, rgba(218, 42, 68, 0.44), transparent 62%),
+        radial-gradient(ellipse 60% 42% at 86% 14%, rgba(206, 36, 62, 0.38), transparent 62%),
+        radial-gradient(ellipse 85% 42% at 50% -10%, rgba(255, 228, 158, 0.20), transparent 58%),
+        radial-gradient(ellipse 85% 52% at 50% -8%, rgba(62, 136, 228, 0.50), transparent 66%),
+        radial-gradient(ellipse 55% 45% at 88% 82%, rgba(20, 102, 74, 0.34), transparent 62%),
+        radial-gradient(ellipse 55% 45% at 12% 84%, rgba(20, 102, 74, 0.32), transparent 62%),
+        linear-gradient(170deg, #1d1a3b 0%, #12254c 48%, #0a1834 100%);
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
@@ -88,9 +89,9 @@
       filter: blur(64px);
       animation: floatOrb 18s ease-in-out infinite alternate;
     }
-    .bokeh-orb.b1 { width: 420px; height: 420px; background: #143d73; opacity: 0.30; top: -100px; left: -100px; }
-    .bokeh-orb.b2 { width: 340px; height: 340px; background: #0f573d; opacity: 0.26; bottom: -40px; right: -40px; animation-delay: -6s; }
-    .bokeh-orb.b3 { width: 280px; height: 280px; background: #c99d4a; opacity: 0.11; top: 38%; left: 14%; animation-delay: -11s; }
+    .bokeh-orb.b1 { width: 460px; height: 460px; background: #d62844; opacity: 0.34; top: -110px; left: -110px; }
+    .bokeh-orb.b2 { width: 360px; height: 360px; background: #167554; opacity: 0.30; bottom: -40px; right: -40px; animation-delay: -6s; }
+    .bokeh-orb.b3 { width: 320px; height: 320px; background: #e0344e; opacity: 0.22; top: 30%; right: 8%; animation-delay: -11s; }
 
     @keyframes floatOrb {
       0%   { transform: translate(0, 0) scale(1); }
@@ -473,16 +474,20 @@
       border-radius: 26px;
       overflow: hidden;
       background:
-        radial-gradient(ellipse 82% 34% at 50% 0%, rgba(255, 228, 158, 0.30) 0%, rgba(228, 195, 123, 0.12) 44%, transparent 72%),
-        radial-gradient(ellipse 92% 44% at 50% 6%, rgba(64, 142, 232, 0.52) 0%, transparent 68%),
-        radial-gradient(ellipse 58% 36% at 88% 85%, rgba(14, 72, 52, 0.24) 0%, transparent 62%),
-        radial-gradient(ellipse 58% 36% at 12% 85%, rgba(14, 72, 52, 0.22) 0%, transparent 62%),
-        linear-gradient(180deg, #183c72 0%, #112b54 28%, #091933 64%, #050e1e 100%);
-      border: 1px solid rgba(245, 219, 152, 0.48);
+        radial-gradient(ellipse 64% 38% at 10% 8%, rgba(224, 42, 68, 0.44) 0%, transparent 64%),
+        radial-gradient(ellipse 62% 38% at 90% 10%, rgba(212, 36, 62, 0.40) 0%, transparent 64%),
+        radial-gradient(ellipse 84% 34% at 50% 0%, rgba(255, 232, 168, 0.34) 0%, rgba(236, 204, 134, 0.15) 44%, transparent 72%),
+        radial-gradient(ellipse 90% 44% at 50% 10%, rgba(78, 148, 238, 0.44) 0%, transparent 68%),
+        radial-gradient(ellipse 66% 32% at 50% 62%, rgba(196, 36, 60, 0.22) 0%, transparent 66%),
+        radial-gradient(ellipse 58% 36% at 88% 85%, rgba(22, 96, 70, 0.30) 0%, transparent 62%),
+        radial-gradient(ellipse 58% 36% at 12% 85%, rgba(22, 96, 70, 0.28) 0%, transparent 62%),
+        linear-gradient(180deg, #2a2c5c 0%, #1b3266 28%, #11244a 64%, #0b1833 100%);
+      border: 1px solid rgba(252, 222, 162, 0.56);
       box-shadow:
-        0 38px 96px rgba(1, 5, 14, 0.84),
-        0 0 0 1px rgba(245, 219, 152, 0.16),
-        inset 0 1px 0 rgba(255, 248, 224, 0.36);
+        0 38px 96px rgba(1, 5, 14, 0.78),
+        0 0 60px rgba(214, 38, 66, 0.18),
+        0 0 0 1px rgba(248, 224, 164, 0.18),
+        inset 0 1px 0 rgba(255, 250, 230, 0.42);
     }
 
     /* Double Gold-Foil Stationery Frame with Fine Corner Ornaments */
@@ -745,10 +750,11 @@
       padding: 30px 32px;
       border-radius: 18px;
       background:
-        radial-gradient(circle at 12% 50%, rgba(28, 118, 82, 0.34), transparent 54%),
-        radial-gradient(circle at 92% 18%, rgba(228, 195, 123, 0.14), transparent 52%),
-        linear-gradient(140deg, rgba(11, 56, 40, 0.88) 0%, rgba(8, 34, 34, 0.92) 55%, rgba(9, 26, 46, 0.92) 100%);
-      border: 1px solid rgba(228, 195, 123, 0.44);
+        radial-gradient(circle at 12% 50%, rgba(36, 138, 98, 0.42), transparent 54%),
+        radial-gradient(circle at 92% 82%, rgba(218, 42, 68, 0.36), transparent 54%),
+        radial-gradient(circle at 92% 18%, rgba(245, 214, 146, 0.18), transparent 52%),
+        linear-gradient(140deg, rgba(18, 76, 56, 0.90) 0%, rgba(32, 32, 54, 0.90) 56%, rgba(62, 18, 38, 0.90) 100%);
+      border: 1px solid rgba(245, 208, 142, 0.52);
       box-shadow: 0 20px 48px rgba(2, 8, 20, 0.50), inset 0 0 0 5px rgba(228, 195, 123, 0.06);
       margin-bottom: 30px;
     }
@@ -830,8 +836,8 @@
       gap: 10px;
       padding: 10px 24px;
       border-radius: 999px;
-      background: rgba(11, 28, 54, 0.65);
-      border: 1px solid rgba(228, 195, 123, 0.32);
+      background: linear-gradient(135deg, rgba(154, 26, 48, 0.50), rgba(20, 42, 78, 0.76));
+      border: 1px solid rgba(248, 208, 146, 0.48);
       font-size: 14px;
       font-weight: 300;
       letter-spacing: 0.06em;
@@ -948,6 +954,52 @@
       background: rgba(22, 102, 73, 0.92);
       border-color: var(--gold-pale);
     }
+    .dock-btn.music-on {
+      background: rgba(184, 30, 54, 0.82);
+      border-color: rgba(252, 222, 162, 0.68);
+      color: #fff8e2;
+      box-shadow: 0 0 18px rgba(224, 44, 72, 0.42);
+    }
+    .dock-btn.music-on:hover {
+      background: rgba(208, 38, 64, 0.92);
+    }
+
+    /* Corner Music Button on Opening Screen */
+    .corner-music-btn {
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      z-index: 65;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(248, 222, 160, 0.48);
+      background: rgba(22, 20, 44, 0.76);
+      backdrop-filter: blur(12px);
+      color: #fff5d6;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      box-shadow: 0 10px 28px rgba(1, 5, 14, 0.55);
+      transition: all 0.25s ease;
+    }
+    .corner-music-btn:hover {
+      background: rgba(184, 30, 54, 0.72);
+      border-color: #fff2cc;
+    }
+    .corner-music-btn.is-playing {
+      background: rgba(184, 30, 54, 0.86);
+      border-color: rgba(255, 236, 182, 0.78);
+      box-shadow: 0 0 20px rgba(226, 44, 72, 0.48);
+    }
+    .corner-music-btn.is-hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
 
     /* Gold Starlight Confetti */
     .sparkle-pop {
@@ -990,7 +1042,7 @@
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
       }
-      body::after, #snow-canvas, .bg-scene, .gift-intro, .action-dock, .wish-toast { display: none !important; }
+      body::after, #snow-canvas, .bg-scene, .gift-intro, .action-dock, .wish-toast, .corner-music-btn { display: none !important; }
       .stage { min-height: auto; padding: 0 !important; opacity: 1 !important; transform: none !important; }
       .invitation-card { width: 100% !important; max-width: 100% !important; box-shadow: none !important; }
     }
@@ -1173,6 +1225,16 @@
   <!-- Toast Notification -->
   <div class="wish-toast" id="wish-toast" role="status" aria-live="polite"></div>
 
+  <!-- Quick Music Toggle for Opening Screen -->
+  <button type="button" class="corner-music-btn" id="intro-music-btn" aria-pressed="false" aria-label="Bật hoặc tắt nhạc Giáng Sinh">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M9 18V5l12-2v13" />
+      <circle cx="6" cy="18" r="3" />
+      <circle cx="18" cy="16" r="3" />
+    </svg>
+    <span id="intro-music-label">Nhạc Noel</span>
+  </button>
+
   <!-- ===== OPENING SCREEN: BOUTIQUE EMERALD GIFT BOX WITH GON TECH LOGO ON BOW ===== -->
   <section class="gift-intro" id="gift-intro" aria-label="Hộp quà thư mời Giáng Sinh Gon tech">
     <div class="intro-kicker">Gon tech &nbsp;✦&nbsp; Holiday 25.12</div>
@@ -1325,11 +1387,11 @@
 
         <!-- Hanging Couture Glass Baubles -->
         <g class="bauble-sway">
-          <line x1="78" y1="22" x2="78" y2="112" stroke="#e4c37b" stroke-width="1" opacity="0.72" />
-          <rect x="73.5" y="110" width="9" height="5" rx="1.2" fill="#e4c37b" />
-          <circle cx="78" cy="133" r="19" fill="url(#baubleEmerald)" stroke="rgba(228,195,123,0.52)" stroke-width="1" />
-          <path d="M62 133 Q78 140 94 133" fill="none" stroke="#f5dfb0" stroke-width="0.9" opacity="0.65" />
-          <ellipse cx="72" cy="125" rx="4.5" ry="2.4" transform="rotate(-32 72 125)" fill="#ffffff" opacity="0.38" />
+          <line x1="78" y1="22" x2="78" y2="112" stroke="#f5dfb0" stroke-width="1.1" opacity="0.82" />
+          <rect x="73.5" y="110" width="9" height="5" rx="1.2" fill="#f5dfb0" />
+          <circle cx="78" cy="133" r="19" fill="url(#baubleBurgundy)" stroke="rgba(255,232,174,0.68)" stroke-width="1.1" />
+          <path d="M62 133 Q78 140 94 133" fill="none" stroke="#fff0c4" stroke-width="1" opacity="0.80" />
+          <ellipse cx="72" cy="125" rx="4.8" ry="2.5" transform="rotate(-32 72 125)" fill="#ffffff" opacity="0.50" />
         </g>
 
         <g class="bauble-sway b-delay-1">
@@ -1359,11 +1421,19 @@
           <path d="M-12 -4 C68 10, 152 36, 258 44 C176 56, 88 50, -12 60 Z" fill="url(#pineDark)" />
           <path d="M-10 8 C60 20, 144 40, 228 44 C152 60, 74 56, -10 72 Z" fill="url(#pineFrost)" opacity="0.70" />
           <path d="M24 16 L66 40 M60 18 L104 44 M98 24 L144 48 M142 30 L186 48" stroke="#fff0c2" stroke-width="1" stroke-linecap="round" opacity="0.62" />
+          <circle cx="48" cy="36" r="4.2" fill="#f03452" stroke="#ffc2cb" stroke-width="0.6" />
+          <circle cx="57" cy="40" r="3.6" fill="#d11e3c" />
+          <circle cx="136" cy="44" r="3.8" fill="#f03452" stroke="#ffc2cb" stroke-width="0.6" />
+          <circle cx="144" cy="47" r="3.2" fill="#d11e3c" />
         </g>
         <g opacity="0.96" transform="translate(860,0) scale(-1,1)">
           <path d="M-12 -4 C68 10, 152 36, 258 44 C176 56, 88 50, -12 60 Z" fill="url(#pineDark)" />
           <path d="M-10 8 C60 20, 144 40, 228 44 C152 60, 74 56, -10 72 Z" fill="url(#pineFrost)" opacity="0.70" />
           <path d="M24 16 L66 40 M60 18 L104 44 M98 24 L144 48 M142 30 L186 48" stroke="#fff0c2" stroke-width="1" stroke-linecap="round" opacity="0.62" />
+          <circle cx="48" cy="36" r="4.2" fill="#f03452" stroke="#ffc2cb" stroke-width="0.6" />
+          <circle cx="57" cy="40" r="3.6" fill="#d11e3c" />
+          <circle cx="136" cy="44" r="3.8" fill="#f03452" stroke="#ffc2cb" stroke-width="0.6" />
+          <circle cx="144" cy="47" r="3.2" fill="#d11e3c" />
         </g>
 
         <!-- Fine Champagne Fairy Light Filament -->
@@ -1645,6 +1715,14 @@
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l2.2 5.4L20 9.6l-5.8 2.2L12 17.5l-2.2-5.7L4 9.6l5.8-2.2L12 2z"/></svg>
       <span>Lời chúc</span>
     </button>
+    <button type="button" class="dock-btn" id="toggle-music-btn" aria-pressed="false">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+        <path d="M9 18V5l12-2v13" />
+        <circle cx="6" cy="18" r="3" />
+        <circle cx="18" cy="16" r="3" />
+      </svg>
+      <span id="music-btn-label">Nhạc Noel</span>
+    </button>
     <button type="button" class="dock-btn" id="toggle-snow-btn">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="4.9" y1="4.9" x2="19.1" y2="19.1"/><line x1="19.1" y1="4.9" x2="4.9" y2="19.1"/></svg>
       <span id="snow-btn-label">Tắt tuyết</span>
@@ -1693,6 +1771,9 @@
         if (isOpened) return;
         isOpened = true;
         openGiftBtn.classList.add('opening');
+        if (!musicManuallyMuted && !musicPlaying) {
+          startChristmasMusic();
+        }
 
         const rect = openGiftBtn.getBoundingClientRect();
         const cx = rect.left + rect.width / 2;
@@ -1706,6 +1787,7 @@
 
         setTimeout(() => {
           giftIntro.classList.add('is-hidden');
+          introMusicBtn.classList.add('is-hidden');
           invitationStage.classList.add('is-visible');
           actionDock.classList.add('is-visible');
           window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1718,6 +1800,7 @@
         invitationStage.classList.remove('is-visible');
         actionDock.classList.remove('is-visible');
         giftIntro.classList.remove('is-hidden');
+        introMusicBtn.classList.remove('is-hidden');
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
 
@@ -1792,7 +1875,135 @@
       resizeCanvas();
       renderSnow();
 
-      // ===== 5. Controls =====
+      // ===== 5. Controls & Christmas Music Box (Web Audio API) =====
+      const musicBtn = document.getElementById('toggle-music-btn');
+      const musicBtnLabel = document.getElementById('music-btn-label');
+      const introMusicBtn = document.getElementById('intro-music-btn');
+      const introMusicLabel = document.getElementById('intro-music-label');
+      let audioCtx = null;
+      let musicTimer = null;
+      let musicPlaying = false;
+      let musicManuallyMuted = false;
+      let melodyStep = 0;
+
+      // Holiday Celesta Medley: "We Wish You a Merry Christmas" + "Jingle Bells"
+      // Format: [melodyHz, bassHz (0 = none), beats]
+      const christmasMedley = [
+        // We Wish You a Merry Christmas
+        [392.00, 0, 1],
+        [523.25, 261.63, 1], [523.25, 0, 0.5], [587.33, 0, 0.5], [523.25, 0, 0.5], [493.88, 0, 0.5],
+        [440.00, 220.00, 1], [440.00, 0, 1], [440.00, 0, 1],
+        [587.33, 293.66, 1], [587.33, 0, 0.5], [659.25, 0, 0.5], [587.33, 0, 0.5], [523.25, 0, 0.5],
+        [493.88, 196.00, 1], [392.00, 0, 1], [392.00, 0, 1],
+        [659.25, 261.63, 1], [659.25, 0, 0.5], [698.46, 0, 0.5], [659.25, 0, 0.5], [587.33, 0, 0.5],
+        [523.25, 220.00, 1], [440.00, 0, 1], [392.00, 0, 0.5], [392.00, 0, 0.5],
+        [440.00, 174.61, 1], [587.33, 196.00, 1], [493.88, 196.00, 1],
+        [523.25, 261.63, 3],
+        // Jingle Bells Chorus
+        [659.25, 261.63, 1], [659.25, 0, 1], [659.25, 196.00, 2],
+        [659.25, 261.63, 1], [659.25, 0, 1], [659.25, 196.00, 2],
+        [659.25, 261.63, 1], [783.99, 0, 1], [523.25, 261.63, 1.5], [587.33, 0, 0.5],
+        [659.25, 261.63, 4],
+        [698.46, 174.61, 1], [698.46, 0, 1], [698.46, 174.61, 1.5], [698.46, 0, 0.5],
+        [698.46, 261.63, 1], [659.25, 0, 1], [659.25, 261.63, 1], [659.25, 0, 0.5], [659.25, 0, 0.5],
+        [659.25, 293.66, 1], [587.33, 0, 1], [587.33, 196.00, 1], [659.25, 0, 1],
+        [587.33, 196.00, 2], [783.99, 196.00, 2],
+        [659.25, 261.63, 1], [659.25, 0, 1], [659.25, 196.00, 2],
+        [659.25, 261.63, 1], [659.25, 0, 1], [659.25, 196.00, 2],
+        [659.25, 261.63, 1], [783.99, 0, 1], [523.25, 261.63, 1.5], [587.33, 0, 0.5],
+        [659.25, 261.63, 4],
+        [698.46, 174.61, 1], [698.46, 0, 1], [698.46, 174.61, 1.5], [698.46, 0, 0.5],
+        [698.46, 261.63, 1], [659.25, 0, 1], [659.25, 261.63, 1], [659.25, 0, 0.5], [659.25, 0, 0.5],
+        [783.99, 196.00, 1], [783.99, 0, 1], [698.46, 196.00, 1], [587.33, 0, 1],
+        [523.25, 261.63, 4]
+      ];
+
+      function playCelestaTone(freq, durationSec, volume, isBass = false) {
+        if (!audioCtx || !freq) return;
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const overtone = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        const overtoneGain = audioCtx.createGain();
+
+        osc.type = isBass ? 'sine' : 'triangle';
+        osc.frequency.setValueAtTime(freq, now);
+
+        overtone.type = 'sine';
+        overtone.frequency.setValueAtTime(freq * 2, now);
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.linearRampToValueAtTime(volume, now + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + durationSec);
+
+        overtoneGain.gain.setValueAtTime(0.0001, now);
+        overtoneGain.gain.linearRampToValueAtTime(isBass ? volume * 0.12 : volume * 0.28, now + 0.015);
+        overtoneGain.gain.exponentialRampToValueAtTime(0.0001, now + durationSec * 0.72);
+
+        osc.connect(gain);
+        overtone.connect(overtoneGain);
+        overtoneGain.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        osc.start(now);
+        overtone.start(now);
+        osc.stop(now + durationSec + 0.06);
+        overtone.stop(now + durationSec + 0.06);
+      }
+
+      function updateMusicUI() {
+        musicBtn.setAttribute('aria-pressed', String(musicPlaying));
+        musicBtn.classList.toggle('music-on', musicPlaying);
+        musicBtnLabel.textContent = musicPlaying ? 'Tắt nhạc' : 'Nhạc Noel';
+        introMusicBtn.setAttribute('aria-pressed', String(musicPlaying));
+        introMusicBtn.classList.toggle('is-playing', musicPlaying);
+        introMusicLabel.textContent = musicPlaying ? 'Đang phát nhạc' : 'Nhạc Noel';
+      }
+
+      function scheduleNextNote() {
+        if (!musicPlaying) return;
+        const [melodyHz, bassHz, beats] = christmasMedley[melodyStep % christmasMedley.length];
+        const beatMs = 340;
+        const durSec = Math.max(0.32, (beats * beatMs * 1.45) / 1000);
+        playCelestaTone(melodyHz, durSec, 0.075, false);
+        if (bassHz) {
+          playCelestaTone(bassHz, durSec * 1.3, 0.036, true);
+        }
+        melodyStep += 1;
+        musicTimer = setTimeout(scheduleNextNote, beats * beatMs);
+      }
+
+      function startChristmasMusic() {
+        const AudioCtx = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtx) return;
+        if (!audioCtx) audioCtx = new AudioCtx();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        if (musicPlaying) return;
+        musicPlaying = true;
+        updateMusicUI();
+        scheduleNextNote();
+      }
+
+      function stopChristmasMusic() {
+        musicPlaying = false;
+        if (musicTimer) clearTimeout(musicTimer);
+        musicTimer = null;
+        updateMusicUI();
+      }
+
+      function toggleChristmasMusic() {
+        if (musicPlaying) {
+          musicManuallyMuted = true;
+          stopChristmasMusic();
+        } else {
+          musicManuallyMuted = false;
+          startChristmasMusic();
+        }
+      }
+
+      musicBtn.addEventListener('click', toggleChristmasMusic);
+      introMusicBtn.addEventListener('click', toggleChristmasMusic);
+
       const snowBtn = document.getElementById('toggle-snow-btn');
       const snowBtnLabel = document.getElementById('snow-btn-label');
       snowBtn.addEventListener('click', () => {
