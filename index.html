@@ -39,11 +39,12 @@
       font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       color: var(--ivory);
       background:
-        radial-gradient(ellipse 80% 50% at 50% -12%, rgba(28, 76, 136, 0.42), transparent 64%),
+        radial-gradient(ellipse 85% 42% at 50% -10%, rgba(255, 224, 148, 0.16), transparent 58%),
+        radial-gradient(ellipse 85% 52% at 50% -8%, rgba(52, 122, 212, 0.56), transparent 66%),
         radial-gradient(ellipse 55% 45% at 88% 82%, rgba(15, 78, 56, 0.30), transparent 62%),
         radial-gradient(ellipse 55% 45% at 12% 84%, rgba(15, 78, 56, 0.28), transparent 62%),
-        radial-gradient(ellipse 40% 35% at 50% 45%, rgba(228, 195, 123, 0.06), transparent 60%),
-        linear-gradient(170deg, #040a16 0%, #08172e 50%, #050f20 100%);
+        radial-gradient(ellipse 40% 35% at 50% 45%, rgba(228, 195, 123, 0.08), transparent 60%),
+        linear-gradient(170deg, #0b1c38 0%, #091830 48%, #050f20 100%);
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
@@ -207,10 +208,10 @@
       font-size: clamp(54px, 8.5vw, 84px);
       font-weight: 400;
       line-height: 1.08;
-      background: linear-gradient(180deg, #fffdf6 0%, #f4dea8 54%, #c59b49 100%);
+      background: linear-gradient(180deg, #ffffff 0%, #fff9e6 42%, #ffe699 78%, #f3c864 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 4px 22px rgba(228, 195, 123, 0.25));
+      filter: drop-shadow(0 0 14px rgba(255, 236, 179, 0.62)) drop-shadow(0 4px 28px rgba(255, 214, 112, 0.45));
       margin-bottom: 12px;
     }
 
@@ -472,15 +473,16 @@
       border-radius: 26px;
       overflow: hidden;
       background:
-        radial-gradient(ellipse 75% 38% at 50% 0%, rgba(30, 78, 138, 0.36) 0%, transparent 65%),
+        radial-gradient(ellipse 82% 34% at 50% 0%, rgba(255, 228, 158, 0.30) 0%, rgba(228, 195, 123, 0.12) 44%, transparent 72%),
+        radial-gradient(ellipse 92% 44% at 50% 6%, rgba(64, 142, 232, 0.52) 0%, transparent 68%),
         radial-gradient(ellipse 58% 36% at 88% 85%, rgba(14, 72, 52, 0.24) 0%, transparent 62%),
         radial-gradient(ellipse 58% 36% at 12% 85%, rgba(14, 72, 52, 0.22) 0%, transparent 62%),
-        linear-gradient(180deg, #0d2140 0%, #091830 42%, #071327 78%, #050e1e 100%);
-      border: 1px solid rgba(228, 195, 123, 0.36);
+        linear-gradient(180deg, #183c72 0%, #112b54 28%, #091933 64%, #050e1e 100%);
+      border: 1px solid rgba(245, 219, 152, 0.48);
       box-shadow:
         0 38px 96px rgba(1, 5, 14, 0.84),
-        0 0 0 1px rgba(228, 195, 123, 0.10),
-        inset 0 1px 0 rgba(251, 240, 211, 0.20);
+        0 0 0 1px rgba(245, 219, 152, 0.16),
+        inset 0 1px 0 rgba(255, 248, 224, 0.36);
     }
 
     /* Double Gold-Foil Stationery Frame with Fine Corner Ornaments */
@@ -526,7 +528,7 @@
 
     .fairy-bulb { animation: fairyGlow 3.2s ease-in-out infinite alternate; }
     .fairy-bulb:nth-child(odd) { animation-delay: -1.5s; }
-    @keyframes fairyGlow { 0% { opacity: 0.55; } 100% { opacity: 1; } }
+    @keyframes fairyGlow { 0% { opacity: 0.78; } 100% { opacity: 1; } }
 
     /* Card Content Body */
     .card-body {
@@ -562,8 +564,8 @@
       justify-content: center;
       padding: 6px;
       border-radius: 16px;
-      background: linear-gradient(135deg, rgba(228, 195, 123, 0.42), rgba(228, 195, 123, 0.14), rgba(164, 218, 255, 0.22));
-      box-shadow: 0 16px 40px rgba(2, 8, 20, 0.62);
+      background: linear-gradient(135deg, rgba(255, 236, 178, 0.68), rgba(245, 216, 140, 0.26), rgba(186, 228, 255, 0.42));
+      box-shadow: 0 14px 40px rgba(2, 8, 20, 0.52), 0 0 28px rgba(255, 228, 152, 0.26);
     }
     .logo-img {
       display: block;
@@ -583,7 +585,8 @@
       font-weight: 500;
       letter-spacing: 0.34em;
       text-transform: uppercase;
-      color: var(--gold-champagne);
+      color: #fff0c4;
+      text-shadow: 0 0 14px rgba(255, 228, 152, 0.45);
       margin-bottom: 14px;
     }
 
@@ -592,10 +595,10 @@
       font-size: clamp(64px, 10vw, 94px);
       font-weight: 400;
       line-height: 1.04;
-      background: linear-gradient(180deg, #fffef9 0%, #f5dfb0 50%, #c69a45 100%);
+      background: linear-gradient(180deg, #ffffff 0%, #fff9e6 42%, #ffe699 78%, #f3c864 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 4px 20px rgba(228, 195, 123, 0.24));
+      filter: drop-shadow(0 0 14px rgba(255, 236, 179, 0.65)) drop-shadow(0 4px 28px rgba(255, 214, 112, 0.48));
       margin-bottom: 10px;
     }
 
@@ -604,7 +607,8 @@
       font-size: clamp(28px, 4.4vw, 39px);
       font-weight: 600;
       letter-spacing: 0.04em;
-      color: var(--ivory);
+      color: #ffffff;
+      text-shadow: 0 2px 18px rgba(255, 244, 214, 0.28);
       margin-bottom: 22px;
     }
 
@@ -1290,32 +1294,32 @@
       <!-- Top Fine-Art Evergreen Pine Garland, Champagne Fairy Lights & Glass-Gold Ornaments -->
       <svg class="top-garland" viewBox="0 0 860 185" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
-          <filter id="warmGlow" x="-60%" y="-60%" width="220%" height="220%">
-            <feGaussianBlur stdDeviation="4" result="blur" />
-            <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+          <filter id="warmGlow" x="-80%" y="-80%" width="260%" height="260%">
+            <feGaussianBlur stdDeviation="5.5" result="blur" />
+            <feMerge><feMergeNode in="blur" /><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
           </filter>
           <radialGradient id="baubleEmerald" cx="35%" cy="30%" r="68%">
-            <stop offset="0%" stop-color="#69cfa0" />
-            <stop offset="44%" stop-color="#145c40" />
-            <stop offset="100%" stop-color="#062418" />
+            <stop offset="0%" stop-color="#9cf2c8" />
+            <stop offset="44%" stop-color="#228c62" />
+            <stop offset="100%" stop-color="#0b3d29" />
           </radialGradient>
           <radialGradient id="baubleGold" cx="35%" cy="30%" r="68%">
-            <stop offset="0%" stop-color="#fff8e0" />
-            <stop offset="48%" stop-color="#dfb867" />
-            <stop offset="100%" stop-color="#7c5918" />
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="45%" stop-color="#ffe08a" />
+            <stop offset="100%" stop-color="#b28228" />
           </radialGradient>
           <radialGradient id="baubleBurgundy" cx="35%" cy="30%" r="68%">
-            <stop offset="0%" stop-color="#e37282" />
-            <stop offset="45%" stop-color="#8e1b2d" />
-            <stop offset="100%" stop-color="#3e0711" />
+            <stop offset="0%" stop-color="#ff9eac" />
+            <stop offset="45%" stop-color="#c42b43" />
+            <stop offset="100%" stop-color="#5e0d1b" />
           </radialGradient>
           <linearGradient id="pineDark" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#145c40" />
-            <stop offset="100%" stop-color="#07271c" />
+            <stop offset="0%" stop-color="#228c62" />
+            <stop offset="100%" stop-color="#0d4732" />
           </linearGradient>
           <linearGradient id="pineFrost" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stop-color="#3a9872" />
-            <stop offset="100%" stop-color="#0d4430" />
+            <stop offset="0%" stop-color="#68d9ab" />
+            <stop offset="100%" stop-color="#1b7453" />
           </linearGradient>
         </defs>
 
@@ -1351,32 +1355,32 @@
         </g>
 
         <!-- Fine Botanical Pine Boughs Left & Right -->
-        <g opacity="0.92">
+        <g opacity="0.96">
           <path d="M-12 -4 C68 10, 152 36, 258 44 C176 56, 88 50, -12 60 Z" fill="url(#pineDark)" />
-          <path d="M-10 8 C60 20, 144 40, 228 44 C152 60, 74 56, -10 72 Z" fill="url(#pineFrost)" opacity="0.52" />
-          <path d="M24 16 L66 40 M60 18 L104 44 M98 24 L144 48 M142 30 L186 48" stroke="#e4c37b" stroke-width="0.9" stroke-linecap="round" opacity="0.38" />
+          <path d="M-10 8 C60 20, 144 40, 228 44 C152 60, 74 56, -10 72 Z" fill="url(#pineFrost)" opacity="0.70" />
+          <path d="M24 16 L66 40 M60 18 L104 44 M98 24 L144 48 M142 30 L186 48" stroke="#fff0c2" stroke-width="1" stroke-linecap="round" opacity="0.62" />
         </g>
-        <g opacity="0.92" transform="translate(860,0) scale(-1,1)">
+        <g opacity="0.96" transform="translate(860,0) scale(-1,1)">
           <path d="M-12 -4 C68 10, 152 36, 258 44 C176 56, 88 50, -12 60 Z" fill="url(#pineDark)" />
-          <path d="M-10 8 C60 20, 144 40, 228 44 C152 60, 74 56, -10 72 Z" fill="url(#pineFrost)" opacity="0.52" />
-          <path d="M24 16 L66 40 M60 18 L104 44 M98 24 L144 48 M142 30 L186 48" stroke="#e4c37b" stroke-width="0.9" stroke-linecap="round" opacity="0.38" />
+          <path d="M-10 8 C60 20, 144 40, 228 44 C152 60, 74 56, -10 72 Z" fill="url(#pineFrost)" opacity="0.70" />
+          <path d="M24 16 L66 40 M60 18 L104 44 M98 24 L144 48 M142 30 L186 48" stroke="#fff0c2" stroke-width="1" stroke-linecap="round" opacity="0.62" />
         </g>
 
         <!-- Fine Champagne Fairy Light Filament -->
-        <path d="M0 18 Q215 80 430 50 Q645 80 860 18" fill="none" stroke="#e4c37b" stroke-width="1" opacity="0.52" />
+        <path d="M0 18 Q215 80 430 50 Q645 80 860 18" fill="none" stroke="#fff0c2" stroke-width="1.25" opacity="0.82" />
 
         <g filter="url(#warmGlow)">
-          <circle class="fairy-bulb" cx="56" cy="33" r="3.4" fill="#fbf0d3" />
-          <circle class="fairy-bulb" cx="128" cy="47" r="3.0" fill="#e4c37b" />
-          <circle class="fairy-bulb" cx="206" cy="56" r="3.6" fill="#fff7e2" />
-          <circle class="fairy-bulb" cx="284" cy="58" r="3.0" fill="#e4c37b" />
-          <circle class="fairy-bulb" cx="358" cy="55" r="3.4" fill="#fbf0d3" />
-          <circle class="fairy-bulb" cx="430" cy="50" r="4.0" fill="#fff9e8" />
-          <circle class="fairy-bulb" cx="502" cy="55" r="3.4" fill="#fbf0d3" />
-          <circle class="fairy-bulb" cx="576" cy="58" r="3.0" fill="#e4c37b" />
-          <circle class="fairy-bulb" cx="654" cy="56" r="3.6" fill="#fff7e2" />
-          <circle class="fairy-bulb" cx="732" cy="47" r="3.0" fill="#e4c37b" />
-          <circle class="fairy-bulb" cx="804" cy="33" r="3.4" fill="#fbf0d3" />
+          <circle class="fairy-bulb" cx="56" cy="33" r="4.4" fill="#ffffff" />
+          <circle class="fairy-bulb" cx="128" cy="47" r="4.0" fill="#ffe8a3" />
+          <circle class="fairy-bulb" cx="206" cy="56" r="4.6" fill="#ffffff" />
+          <circle class="fairy-bulb" cx="284" cy="58" r="4.0" fill="#ffe8a3" />
+          <circle class="fairy-bulb" cx="358" cy="55" r="4.4" fill="#fff9e2" />
+          <circle class="fairy-bulb" cx="430" cy="50" r="5.2" fill="#ffffff" />
+          <circle class="fairy-bulb" cx="502" cy="55" r="4.4" fill="#fff9e2" />
+          <circle class="fairy-bulb" cx="576" cy="58" r="4.0" fill="#ffe8a3" />
+          <circle class="fairy-bulb" cx="654" cy="56" r="4.6" fill="#ffffff" />
+          <circle class="fairy-bulb" cx="732" cy="47" r="4.0" fill="#ffe8a3" />
+          <circle class="fairy-bulb" cx="804" cy="33" r="4.4" fill="#ffffff" />
         </g>
       </svg>
 
